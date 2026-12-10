@@ -1,0 +1,200 @@
+{
+ "players": [
+  {
+   "id": "karrigan",
+   "nick": "karrigan",
+   "role": "IGL",
+   "price": 140,
+   "skill": 0.92
+  },
+  {
+   "id": "apex",
+   "nick": "apEX",
+   "role": "IGL",
+   "price": 150,
+   "skill": 0.95
+  },
+  {
+   "id": "aleksib",
+   "nick": "Aleksib",
+   "role": "IGL",
+   "price": 145,
+   "skill": 0.93
+  },
+  {
+   "id": "maj3r",
+   "nick": "MAJ3R",
+   "role": "IGL",
+   "price": 135,
+   "skill": 0.94
+  },
+  {
+   "id": "blitz",
+   "nick": "bLitz",
+   "role": "IGL",
+   "price": 155,
+   "skill": 1.0
+  },
+  {
+   "id": "zywoo",
+   "nick": "ZywOo",
+   "role": "AWP",
+   "price": 300,
+   "skill": 1.32
+  },
+  {
+   "id": "m0nesy",
+   "nick": "m0NESY",
+   "role": "AWP",
+   "price": 270,
+   "skill": 1.24
+  },
+  {
+   "id": "sh1ro",
+   "nick": "sh1ro",
+   "role": "AWP",
+   "price": 240,
+   "skill": 1.18
+  },
+  {
+   "id": "w0nderful",
+   "nick": "w0nderful",
+   "role": "AWP",
+   "price": 190,
+   "skill": 1.08
+  },
+  {
+   "id": "910",
+   "nick": "910",
+   "role": "AWP",
+   "price": 165,
+   "skill": 1.05
+  },
+  {
+   "id": "donk",
+   "nick": "donk",
+   "role": "RIF",
+   "price": 320,
+   "skill": 1.38
+  },
+  {
+   "id": "niko",
+   "nick": "NiKo",
+   "role": "RIF",
+   "price": 230,
+   "skill": 1.16
+  },
+  {
+   "id": "ropz",
+   "nick": "ropz",
+   "role": "RIF",
+   "price": 220,
+   "skill": 1.14
+  },
+  {
+   "id": "xantares",
+   "nick": "XANTARES",
+   "role": "RIF",
+   "price": 200,
+   "skill": 1.12
+  },
+  {
+   "id": "kscerato",
+   "nick": "KSCERATO",
+   "role": "RIF",
+   "price": 195,
+   "skill": 1.11
+  },
+  {
+   "id": "frozen",
+   "nick": "frozen",
+   "role": "RIF",
+   "price": 180,
+   "skill": 1.09
+  },
+  {
+   "id": "flamez",
+   "nick": "flameZ",
+   "role": "RIF",
+   "price": 170,
+   "skill": 1.07
+  },
+  {
+   "id": "yuurih",
+   "nick": "yuurih",
+   "role": "RIF",
+   "price": 165,
+   "skill": 1.06
+  },
+  {
+   "id": "spinx",
+   "nick": "Spinx",
+   "role": "RIF",
+   "price": 150,
+   "skill": 1.03
+  },
+  {
+   "id": "yekindar",
+   "nick": "YEKINDAR",
+   "role": "RIF",
+   "price": 130,
+   "skill": 0.98
+  }
+ ],
+ "events": [
+  {
+   "id": "sim-md3",
+   "name": "Partida simulada",
+   "games": 1,
+   "results": null
+  },
+  {
+   "id": "sim-major",
+   "name": "Campeonato simulado (3 jogos)",
+   "games": 3,
+   "results": null
+  },
+  {
+   "id": "exemplo-real",
+   "name": "Exemplo com stats manuais",
+   "games": 1,
+   "results": [
+    {
+     "donk": {
+      "rating": 1.45,
+      "kills": 24,
+      "deaths": 15,
+      "adr": 98,
+      "kast": 78,
+      "clutches": 1,
+      "fk": 5,
+      "fd": 2,
+      "multi": 6
+     },
+     "zywoo": {
+      "rating": 1.28,
+      "kills": 21,
+      "deaths": 14,
+      "adr": 84,
+      "kast": 80,
+      "clutches": 2,
+      "fk": 4,
+      "fd": 1,
+      "multi": 4
+     },
+     "karrigan": {
+      "rating": 0.78,
+      "kills": 10,
+      "deaths": 18,
+      "adr": 58,
+      "kast": 62,
+      "clutches": 0,
+      "fk": 1,
+      "fd": 4,
+      "multi": 1
+     }
+    }
+   ]
+  }
+ ]
+}
