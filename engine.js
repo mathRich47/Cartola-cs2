@@ -1,4 +1,4 @@
-import { PLAYERS, roster } from './data/playersData.js';
+import { PLAYERS, roster } from './playersData.js';
 export const MAPS = { Mirage: 0.52, Inferno: 0.51, Nuke: 0.55, Ancient: 0.53, Anubis: 0.47 }; // vantagem CT
 export const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const noise = () => Math.random() + Math.random() - 1;

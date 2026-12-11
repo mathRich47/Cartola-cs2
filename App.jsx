@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
-import { PLAYERS, TEAMS, roster } from './data/playersData.js';
+import { PLAYERS, TEAMS, roster } from './playersData.js';
 import { MAPS, simulate, quick, evaluate, settle } from './engine.js';
-import localMatches from './data/matches.json';
+import localMatches from './matches.json';
 
 const KEY = 'cs2f-save-v2';
 const SLOTS = ['IGL', 'AWPer', 'Rifle', 'Rifle', 'Rifle'];
