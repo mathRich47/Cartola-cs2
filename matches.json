@@ -1,0 +1,15 @@
+{
+ "matches": [
+  {
+   "id": "exemplo-1",
+   "event": "Exemplo Major",
+   "bo": 3,
+   "team1": "Vitality",
+   "team2": "Spirit",
+   "start": "2030-01-01T18:00:00Z",
+   "maps": null,
+   "score": null,
+   "stats": null
+  }
+ ]
+}
